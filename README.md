@@ -12,7 +12,7 @@ A simple True/False quiz application built with Flutter.
 
 | Quiz | Finish |
 |------|--------|
-| ![Quiz](screenshots/img.png) | ![Finish](screenshots/img_1.png) |
+| ![Quiz](Screens/img.png) | ![Finish](Screens/img_1.png) |
 ## Technologies
 
 - Flutter
